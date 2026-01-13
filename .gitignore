@@ -1,0 +1,13 @@
+# Environment variables (API keys)
+.env
+
+# Workspace contents (user's project code)
+workspace/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
